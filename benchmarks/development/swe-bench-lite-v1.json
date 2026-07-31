@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "swe-bench-lite-development-v1",
+  "split": "development",
+  "source": {
+    "dataset": "princeton-nlp/SWE-bench_Lite",
+    "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+    "url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite",
+    "retrieved_at": "2026-07-26T08:20:00Z"
+  },
+  "tasks": [
+    {"id":"astropy__astropy-12907","repository_url":"https://github.com/astropy/astropy","base_commit":"d16bfe05a744909de4b27f5875fe0d4ed41ce607","statement":"Fix separability_matrix for nested CompoundModels.","required_tests":["astropy/modeling/tests/test_separable.py::test_separable[compound_model6-result6]","astropy/modeling/tests/test_separable.py::test_separable[compound_model9-result9]"]},
+    {"id":"astropy__astropy-14182","repository_url":"https://github.com/astropy/astropy","base_commit":"a5917978be39d13cd90b517e1de4e7a539ffaa48","statement":"Support header rows in reStructuredText table output.","required_tests":["astropy/io/ascii/tests/test_rst.py::test_rst_with_header_rows"]},
+    {"id":"astropy__astropy-14365","repository_url":"https://github.com/astropy/astropy","base_commit":"7269fa3e33e8d02485a647da91a5a2a60a06af61","statement":"Make ascii.qdp commands case-insensitive.","required_tests":["astropy/io/ascii/tests/test_qdp.py::test_roundtrip[True]"]},
+    {"id":"astropy__astropy-14995","repository_url":"https://github.com/astropy/astropy","base_commit":"b16c7d12ccbc7b2d20364b89fb44285bcbfede54","statement":"Fix NDDataRef mask propagation when one operand has no mask.","required_tests":["astropy/nddata/mixins/tests/test_ndarithmetic.py::test_nddata_bitmask_arithmetic"]},
+    {"id":"astropy__astropy-6938","repository_url":"https://github.com/astropy/astropy","base_commit":"c76af9ed6bb89bfba45b9f5bc1e635188278e2fa","statement":"Fix FITS ASCII table parsing for D exponents.","required_tests":["astropy/io/fits/tests/test_checksum.py::TestChecksumFunctions::test_ascii_table_data","astropy/io/fits/tests/test_table.py::TestTableFunctions::test_ascii_table"]},
+    {"id":"astropy__astropy-7746","repository_url":"https://github.com/astropy/astropy","base_commit":"d5bd3f68bb6d5ce3a61bdce9883ee750d1afade5","statement":"Handle empty arrays in WCS transformations.","required_tests":["astropy/wcs/tests/test_wcs.py::test_zero_size_input"]},
+    {"id":"django__django-10914","repository_url":"https://github.com/django/django","base_commit":"e7fd69d051eaa67cb17f172a39b57253e9cb831a","statement":"Set the default FILE_UPLOAD_PERMISSION to 0o644.","required_tests":["test_override_file_upload_permissions (test_utils.tests.OverrideSettingsTests)"]},
+    {"id":"django__django-10924","repository_url":"https://github.com/django/django","base_commit":"bceadd2788dc2dad53eba0caae172bd8522fd483","statement":"Allow FilePathField path to accept a callable.","required_tests":["test_callable_path (model_fields.test_filepathfield.FilePathFieldTests)"]},
+    {"id":"django__django-11001","repository_url":"https://github.com/django/django","base_commit":"ef082ebb84f00e38af4e8880d04e8365c2766d34","statement":"Preserve multiline RawSQL order_by clauses.","required_tests":["test_order_by_multiline_sql (expressions.tests.BasicExpressionsTests)","test_order_of_operations (expressions.tests.BasicExpressionsTests)"]},
+    {"id":"django__django-11019","repository_url":"https://github.com/django/django","base_commit":"93e892bb645b16ebaf287beb5fe7f3ffe8d10408","statement":"Avoid spurious MediaOrderConflictWarnings when merging three or more media objects.","required_tests":["test_merge_js_three_way (forms_tests.tests.test_media.FormsMediaTestCase)","test_merge_css_three_way (forms_tests.tests.test_media.FormsMediaTestCase)"]}
+  ]
+}

@@ -1,0 +1,26 @@
+name: Benchmark task
+description: Propose a versioned, executable repository task
+title: "benchmark: "
+labels: [benchmark]
+body:
+  - type: input
+    id: repository
+    attributes: {label: Repository URL, placeholder: "https://github.com/owner/repository"}
+    validations: {required: true}
+  - type: input
+    id: commit
+    attributes: {label: Exact base commit, description: Lowercase 40-character SHA.}
+    validations: {required: true}
+  - type: textarea
+    id: task
+    attributes: {label: Task and executable oracle, description: Include setup, tests, license, expected paths, and provenance.}
+    validations: {required: true}
+  - type: checkboxes
+    id: safeguards
+    attributes:
+      label: Safeguards
+      options:
+        - label: The task contains no private data or hidden reference patch.
+          required: true
+        - label: The repository license permits this use and redistribution of task metadata.
+          required: true

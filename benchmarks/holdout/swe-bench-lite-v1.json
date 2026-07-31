@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "swe-bench-lite-holdout-v1",
+  "split": "holdout",
+  "sealed": true,
+  "source": {
+    "dataset": "princeton-nlp/SWE-bench_Lite",
+    "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+    "url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite",
+    "retrieved_at": "2026-07-26T08:20:00Z"
+  },
+  "tasks": [
+    {"id":"django__django-11039","repository_url":"https://github.com/django/django","base_commit":"d5276398046ce4a102776a1e67dcac2884d80dfe","statement":"Respect non-transactional DDL behavior in sqlmigrate output.","required_tests":["test_sqlmigrate_for_non_transactional_databases (migrations.test_commands.MigrateTests)"]},
+    {"id":"django__django-11049","repository_url":"https://github.com/django/django","base_commit":"17455e924e243e7a55e8a38f45966d8cbb27c273","statement":"Correct the expected DurationField input format in validation errors.","required_tests":["test_invalid_string (model_fields.test_durationfield.TestValidation)"]},
+    {"id":"django__django-11099","repository_url":"https://github.com/django/django","base_commit":"d26b2424437dabeeca94d7900b37d2df4410da0c","statement":"Reject trailing newlines in username validators.","required_tests":["test_ascii_validator (auth_tests.test_validators.UsernameValidatorsTests)","test_unicode_validator (auth_tests.test_validators.UsernameValidatorsTests)"]}
+  ]
+}

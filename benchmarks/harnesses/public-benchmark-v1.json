@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "provider_label": "user-configured",
+  "model_label": "user-configured",
+  "configs": [
+    {"id":"baseline-v1","version":"1","prompt_version":"baseline-v1","planning_policy":"none","context_policy":"targeted","memory_policy":"none","verification_policy":"optional","max_iterations":12,"max_tool_calls":40},
+    {"id":"plan-first-v1","version":"1","prompt_version":"baseline-v1","planning_policy":"required-before-edit","context_policy":"targeted","memory_policy":"none","verification_policy":"optional","max_iterations":12,"max_tool_calls":40},
+    {"id":"verify-required-v1","version":"1","prompt_version":"baseline-v1","planning_policy":"none","context_policy":"targeted","memory_policy":"none","verification_policy":"required","max_iterations":12,"max_tool_calls":40}
+  ]
+}

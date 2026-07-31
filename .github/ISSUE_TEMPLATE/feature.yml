@@ -1,0 +1,17 @@
+name: Feature request
+description: Propose a measured product or harness improvement
+title: "feature: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: Problem, description: Describe the user workflow and evidence gap.}
+    validations: {required: true}
+  - type: textarea
+    id: proposal
+    attributes: {label: Proposed change, description: Include alternatives and security or reproducibility effects.}
+    validations: {required: true}
+  - type: textarea
+    id: measurement
+    attributes: {label: Success measure, description: State how the improvement can be tested.}
+    validations: {required: true}

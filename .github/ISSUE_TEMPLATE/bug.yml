@@ -1,0 +1,22 @@
+name: Bug report
+description: Report reproducible incorrect HarnessForge behavior
+title: "bug: "
+labels: [bug]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed behavior
+      description: Include the smallest reproduction and expected behavior. Remove secrets and private source.
+    validations: {required: true}
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python, Node, Docker, HarnessForge revision, and relevant health output.
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Sanitized run ID, event boundary, evaluator output, or artifact checksum.
