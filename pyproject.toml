@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=75", "wheel"]
+requires = ["setuptools>=83.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -12,28 +12,28 @@ license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [{ name = "HarnessForge contributors" }]
 dependencies = [
-  "alembic>=1.14,<2",
-  "fastapi>=0.115,<1",
-  "httpx>=0.28,<1",
-  "jsonschema>=4.23,<5",
-  "pydantic>=2.10,<3",
-  "pydantic-settings>=2.7,<3",
-  "PyYAML>=6.0,<7",
-  "sqlalchemy>=2.0,<3",
-  "uvicorn[standard]>=0.34,<1",
+  "alembic>=1.18.5,<2",
+  "fastapi>=0.140.13,<1",
+  "httpx>=0.28.1,<1",
+  "jsonschema>=4.26.0,<5",
+  "pydantic>=2.13.4,<3",
+  "pydantic-settings>=2.14.2,<3",
+  "PyYAML>=6.0.3,<7",
+  "sqlalchemy>=2.0.51,<3",
+  "uvicorn[standard]>=0.51.0,<1",
 ]
 
 [project.optional-dependencies]
 dev = [
-  "mypy>=1.14,<2",
-  "pytest>=8.3,<9",
-  "pytest-asyncio>=0.25,<1",
-  "pytest-cov>=6,<7",
-  "ruff>=0.9,<1",
-  "types-jsonschema>=4.23,<5",
-  "types-PyYAML>=6.0,<7",
+  "mypy>=2.3.0,<3",
+  "pytest>=9.1.1,<10",
+  "pytest-asyncio>=1.4.0,<2",
+  "pytest-cov>=7.1.0,<8",
+  "ruff>=0.16.0,<1",
+  "types-jsonschema>=4.26.0.20260518,<5",
+  "types-PyYAML>=6.0.12.20260724,<7",
 ]
-openai = ["openai>=2.48,<3"]
+openai = ["openai>=2.49.0,<3"]
 
 [project.scripts]
 harnessforge-api = "harnessforge_api.main:main"
